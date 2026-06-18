@@ -1,0 +1,74 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\Workspace\\vibecoding-signal-light\\agent_hook.py codex",
+            "statusMessage": "Updating signal light"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\Workspace\\vibecoding-signal-light\\agent_hook.py codex",
+            "statusMessage": "Updating signal light"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\Workspace\\vibecoding-signal-light\\agent_hook.py codex",
+            "statusMessage": "Updating signal light"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\Workspace\\vibecoding-signal-light\\agent_hook.py codex",
+            "statusMessage": "Updating signal light"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\Workspace\\vibecoding-signal-light\\agent_hook.py codex",
+            "statusMessage": "Updating signal light"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python D:\\Workspace\\vibecoding-signal-light\\agent_hook.py codex",
+            "statusMessage": "Updating signal light"
+          }
+        ]
+      }
+    ]
+  }
+}

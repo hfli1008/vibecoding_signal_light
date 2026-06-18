@@ -1,0 +1,15 @@
+{
+  "notify_provider": "ntfy",
+  "wecom_webhook": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=替换成你的机器人key",
+  "ntfy_url": "",
+  "ntfy_topic": "",
+  "ntfy_username": "替换成你的ntfy用户名",
+  "ntfy_password": "替换成你的ntfy密码",
+  "serial_port": "auto",
+  "baud_rate": 115200,
+  "poll_interval_seconds": 0.5,
+  "reconnect_seconds": 2,
+  "web_host": "127.0.0.1",
+  "web_port": 8787,
+  "log_retention_days": 7
+}
